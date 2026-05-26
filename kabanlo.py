@@ -300,6 +300,7 @@ class AdvancedPigFarm:
             print(f"❌ Ошибка загрузки файла: {e}")
             return False
 
+
 # Пример использования улучшенного класса
 def main():
     # Создаем ферму
@@ -328,6 +329,10 @@ def main():
     feed_info = farm.calculate_feed_requirements(30)
     for group_name, info in feed_info['by_category'].items():
         print(f"{group_name}: {info['feed_kg']:.0f} кг корма, стоимость: {info['cost_rub']:.0f} руб")
+    
+    # Ожидание нажатия Enter перед выходом
+    input("\nНажмите Enter для выхода...")
+
 
 if __name__ == "__main__":
     main()
